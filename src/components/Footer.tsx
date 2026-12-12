@@ -1,4 +1,9 @@
-import { BUSINESS_NAME, WHATSAPP_DISPLAY, buildWhatsAppUrl } from '../data/catalog';
+import {
+  BUSINESS_NAME,
+  OFFICE_ADDRESS,
+  WHATSAPP_DISPLAY,
+  buildWhatsAppUrl,
+} from '../data/catalog';
 
 export function Footer() {
   const footerWhatsAppUrl = buildWhatsAppUrl(
@@ -25,7 +30,7 @@ export function Footer() {
             </a>
           </div>
           <p className="text-xs font-mono text-[#A1A7B3]">
-            CAT Heavy Equipment Spare Parts · Direct WhatsApp Desk ({WHATSAPP_DISPLAY})
+            {OFFICE_ADDRESS} · WhatsApp: {WHATSAPP_DISPLAY}
           </p>
         </div>
 

@@ -6,6 +6,7 @@ import engineFilterKitImg from '../assets/images/part_engine_filter_kit_17970681
 import depotInspectionImg from '../assets/images/craft_heavy_depot_1797068124793.jpg';
 
 export const BUSINESS_NAME = 'Anaco Global Resources & Services LTD';
+export const OFFICE_ADDRESS = 'NO 39 Olu Obansanjo Road, Ikoku Port Harcourt Shop 7';
 export const WHATSAPP_PHONE = '2348066565282';
 export const WHATSAPP_DISPLAY = '+234 806 656 5282';
 

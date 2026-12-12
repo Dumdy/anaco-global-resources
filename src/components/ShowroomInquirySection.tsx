@@ -1,8 +1,9 @@
 import { useState } from 'react';
-import { Check, Copy, MessageCircle, Phone } from 'lucide-react';
+import { Check, Copy, MapPin, MessageCircle, Phone } from 'lucide-react';
 import {
   BUSINESS_NAME,
   DISPATCH_DESKS,
+  OFFICE_ADDRESS,
   WHATSAPP_DISPLAY,
   buildWhatsAppUrl,
 } from '../data/catalog';
@@ -87,7 +88,7 @@ export function ShowroomInquirySection() {
 
             <div className="bg-white border border-[#DEDED8] rounded-lg p-6 sm:p-7 space-y-5">
               <div className="flex items-start justify-between gap-4 pb-4 border-b border-[#DEDED8]">
-                <div className="space-y-1">
+                <div className="space-y-1.5">
                   <h3 className="font-display text-xl font-semibold text-[#0E1012]">
                     {activeDesk.name}
                   </h3>
@@ -97,10 +98,18 @@ export function ShowroomInquirySection() {
                       WhatsApp Hotline: {WHATSAPP_DISPLAY}
                     </span>
                   </p>
+                  <p className="text-sm text-[#4E535C] flex items-center gap-1.5">
+                    <MapPin className="w-4 h-4 text-[#8A6400] shrink-0" aria-hidden="true" />
+                    <span>{OFFICE_ADDRESS}</span>
+                  </p>
                 </div>
               </div>
 
               <dl className="divide-y divide-[#DEDED8] text-sm">
+                <div className="py-3 grid grid-cols-12 gap-3">
+                  <dt className="col-span-4 text-xs font-mono text-[#4E535C]">Office</dt>
+                  <dd className="col-span-8 text-[#0E1012]">{OFFICE_ADDRESS}</dd>
+                </div>
                 <div className="py-3 grid grid-cols-12 gap-3">
                   <dt className="col-span-4 text-xs font-mono text-[#4E535C]">Coverage</dt>
                   <dd className="col-span-8 text-[#0E1012]">{activeDesk.coverage}</dd>
