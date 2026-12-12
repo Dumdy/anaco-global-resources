@@ -5,15 +5,15 @@
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 
-  --color-canvas: #F7F7F5;
+  --color-canvas: #F6F6F4;
   --color-surface: #FFFFFF;
   --color-stone-subtle: #ECECE8;
-  --color-hairline: #E0E0DA;
-  --color-ink: #141619;
-  --color-ink-muted: #525760;
-  --color-foundry: #1B4332;
-  --color-foundry-hover: #143326;
-  --color-brass: #8C6A2F;
+  --color-hairline: #DEDED8;
+  --color-ink: #0E1012;
+  --color-ink-muted: #4E535C;
+  --color-cat-yellow: #FFCD11;
+  --color-cat-yellow-hover: #EAB800;
+  --color-cat-ochre: #8A6400;
 }
 
 @layer base {
@@ -31,7 +31,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-foundry);
+    outline: 2px solid var(--color-cat-yellow);
     outline-offset: 2px;
   }
 }

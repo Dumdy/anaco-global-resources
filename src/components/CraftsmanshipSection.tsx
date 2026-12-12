@@ -46,13 +46,13 @@ export function CraftsmanshipSection() {
   return (
     <section
       id="quality"
-      className="bg-[#141619] text-[#F7F7F5] py-16 lg:py-24 border-b border-white/10"
+      className="bg-[#0E1012] text-[#F6F6F4] py-16 lg:py-24 border-b border-white/10"
     >
       <div className="max-w-[1360px] mx-auto px-5 sm:px-8 space-y-16 lg:space-y-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
           <div className="lg:col-span-6 flex flex-col justify-between gap-10">
             <div className="space-y-4">
-              <p className="text-xs font-mono tracking-wide text-[#A1A7B3]">
+              <p className="text-xs font-mono tracking-wide text-[#FFCD11]">
                 Sourcing &amp; Inspection · {BUSINESS_NAME}
               </p>
               <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-white text-balance leading-tight">
@@ -80,15 +80,15 @@ export function CraftsmanshipSection() {
           </div>
 
           <div className="lg:col-span-6 flex flex-col gap-6">
-            <div className="relative flex-1 min-h-[300px] sm:min-h-[380px] rounded-lg overflow-hidden border border-white/12 bg-[#1D2025]">
+            <div className="relative flex-1 min-h-[300px] sm:min-h-[380px] rounded-lg overflow-hidden border border-white/12 bg-[#171A1E]">
               <ResilientImage
                 src={DEPOT_IMAGE.src}
                 alt={DEPOT_IMAGE.alt}
                 fallbackTitle="Heavy Equipment Parts Inspection Bench"
                 className="w-full h-full object-cover object-center lg:h-full"
               />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#141619]/90 via-[#141619]/40 to-transparent px-6 pt-12 pb-5">
-                <p className="text-xs font-mono text-white/90">
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0E1012]/90 via-[#0E1012]/40 to-transparent px-6 pt-12 pb-5">
+                <p className="text-xs font-mono text-[#FFCD11]">
                   Final Drive &amp; Hydraulic Inspection Bench · Precision Fitment Checks
                 </p>
               </div>
@@ -98,7 +98,7 @@ export function CraftsmanshipSection() {
               {CLIENT_REVIEWS.map((review) => (
                 <figure
                   key={review.id}
-                  className="bg-[#1B1E23] border border-white/12 rounded-lg p-5 flex flex-col justify-between gap-4"
+                  className="bg-[#171A1E] border border-white/12 rounded-lg p-5 flex flex-col justify-between gap-4"
                 >
                   <blockquote className="text-sm text-[#D6DAE2] leading-relaxed tracking-[0.01em]">
                     &ldquo;{review.quote}&rdquo;
@@ -110,7 +110,7 @@ export function CraftsmanshipSection() {
                     <div className="text-xs text-[#A1A7B3]">
                       {review.role} · {review.organization}
                     </div>
-                    <div className="text-xs font-mono text-[#E2B44F] pt-1 tabular-nums">
+                    <div className="text-xs font-mono text-[#FFCD11] pt-1 tabular-nums">
                       {review.metric}
                     </div>
                   </figcaption>
@@ -125,7 +125,7 @@ export function CraftsmanshipSection() {
           className="pt-12 lg:pt-16 border-t border-white/12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"
         >
           <div className="lg:col-span-5 space-y-4">
-            <p className="text-xs font-mono tracking-wide text-[#A1A7B3]">
+            <p className="text-xs font-mono tracking-wide text-[#FFCD11]">
               Supported CAT Fleet · Model Lookup
             </p>
             <h3 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-white text-balance">
@@ -150,10 +150,10 @@ export function CraftsmanshipSection() {
                         type="button"
                         onClick={() => handleGroupSelect(group.id)}
                         aria-pressed={isSelected}
-                        className={`min-h-[42px] px-3 py-2 text-xs font-medium rounded-md border text-left transition-colors duration-150 cursor-pointer truncate ${
+                        className={`min-h-[42px] px-3 py-2 text-xs font-semibold rounded-md border text-left transition-colors duration-150 cursor-pointer truncate ${
                           isSelected
-                            ? 'bg-[#15653A] border-[#1F844D] text-white'
-                            : 'bg-[#1B1E23] border-white/12 text-[#C2C7D0] hover:border-white/30 hover:text-white'
+                            ? 'bg-[#FFCD11] border-[#FFCD11] text-[#0E1012]'
+                            : 'bg-[#171A1E] border-white/12 text-[#C2C7D0] hover:border-white/30 hover:text-white'
                         }`}
                       >
                         {group.name}
@@ -178,8 +178,8 @@ export function CraftsmanshipSection() {
                         aria-pressed={isSelected}
                         className={`min-h-[36px] px-3 py-1.5 text-xs font-mono rounded border transition-colors duration-150 cursor-pointer whitespace-nowrap ${
                           isSelected
-                            ? 'bg-white text-[#141619] border-white font-medium'
-                            : 'bg-[#1B1E23] text-[#C2C7D0] border-white/12 hover:border-white/30 hover:text-white'
+                            ? 'bg-white text-[#0E1012] border-white font-medium'
+                            : 'bg-[#171A1E] text-[#C2C7D0] border-white/12 hover:border-white/30 hover:text-white'
                         }`}
                       >
                         {model}
@@ -191,7 +191,7 @@ export function CraftsmanshipSection() {
             </div>
           </div>
 
-          <div className="lg:col-span-7 bg-[#1B1E23] border border-white/12 rounded-lg p-6 sm:p-8 space-y-6">
+          <div className="lg:col-span-7 bg-[#171A1E] border border-white/12 rounded-lg p-6 sm:p-8 space-y-6">
             <div className="flex flex-wrap items-baseline justify-between gap-2 pb-4 border-b border-white/10">
               <div>
                 <div className="font-display text-lg font-semibold text-white">
@@ -204,7 +204,7 @@ export function CraftsmanshipSection() {
             </div>
 
             <div className="space-y-3">
-              <div className="text-xs font-mono text-[#E2B44F]">
+              <div className="text-xs font-mono text-[#FFCD11]">
                 Fast-Moving Assemblies Stocked for {selectedModel}
               </div>
               <ul className="divide-y divide-white/10 border-t border-b border-white/10 text-sm text-[#E4E7EC]">
@@ -232,7 +232,7 @@ export function CraftsmanshipSection() {
                 href={fitmentWhatsAppUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 text-xs font-medium text-white bg-[#15653A] hover:bg-[#104E2C] rounded-md transition-colors whitespace-nowrap shrink-0"
+                className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 text-xs font-semibold text-[#0E1012] bg-[#FFCD11] hover:bg-[#EAB800] rounded-md transition-colors whitespace-nowrap shrink-0"
               >
                 <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
                 <span>Ask on WhatsApp ({selectedModel})</span>

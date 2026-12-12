@@ -21,10 +21,10 @@ export function ResilientImage({
       <div
         role="img"
         aria-label={alt}
-        className={`flex flex-col items-center justify-center gap-3 bg-[#ECECE8] text-[#525760] px-6 text-center ${className}`}
+        className={`flex flex-col items-center justify-center gap-3 bg-[#ECECE8] text-[#4E535C] px-6 text-center ${className}`}
       >
-        <Package className="w-8 h-8 stroke-[1.5] text-[#1B4332]" aria-hidden="true" />
-        <span className="text-xs font-medium tracking-tight text-[#141619]">
+        <Package className="w-8 h-8 stroke-[1.5] text-[#8A6400]" aria-hidden="true" />
+        <span className="text-xs font-medium tracking-tight text-[#0E1012]">
           {fallbackTitle || alt}
         </span>
       </div>

@@ -41,18 +41,18 @@ export function ShowroomInquirySection() {
   };
 
   return (
-    <section id="contact" className="bg-[#F7F7F5] py-16 lg:py-24">
+    <section id="contact" className="bg-[#F6F6F4] py-16 lg:py-24">
       <div className="max-w-[1360px] mx-auto px-5 sm:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
           <div className="lg:col-span-6 space-y-8">
             <div className="space-y-3">
-              <p className="text-xs font-mono text-[#525760]">
+              <p className="text-xs font-mono text-[#4E535C]">
                 Direct Sales &amp; Parts Counter · WhatsApp Only Ordering
               </p>
-              <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#141619] text-balance">
+              <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#0E1012] text-balance">
                 Contact {BUSINESS_NAME} directly on WhatsApp.
               </h2>
-              <p className="text-base text-[#525760] leading-relaxed max-w-[52ch]">
+              <p className="text-base text-[#4E535C] leading-relaxed max-w-[52ch]">
                 Items are not sold via online checkout on this site. Every order is
                 confirmed person-to-person with our parts team on WhatsApp to guarantee
                 exact CAT fitment, live stock status, and freight coordination.
@@ -62,7 +62,7 @@ export function ShowroomInquirySection() {
             <div
               role="tablist"
               aria-label="Anaco Global parts desks"
-              className="inline-flex items-center gap-1 p-1 bg-[#ECECE8] rounded-md border border-[#E0E0DA]"
+              className="inline-flex items-center gap-1 p-1 bg-[#ECECE8] rounded-md border border-[#DEDED8]"
             >
               {DISPATCH_DESKS.map((desk) => {
                 const isActive = desk.id === activeDesk.id;
@@ -75,8 +75,8 @@ export function ShowroomInquirySection() {
                     onClick={() => setActiveDeskId(desk.id)}
                     className={`min-h-[40px] px-4 py-2 text-xs font-medium rounded transition-colors duration-150 cursor-pointer whitespace-nowrap shrink-0 ${
                       isActive
-                        ? 'bg-white text-[#141619] shadow-xs'
-                        : 'text-[#525760] hover:text-[#141619]'
+                        ? 'bg-[#0E1012] text-[#FFCD11]'
+                        : 'text-[#4E535C] hover:text-[#0E1012]'
                     }`}
                   >
                     {desk.label}
@@ -85,48 +85,48 @@ export function ShowroomInquirySection() {
               })}
             </div>
 
-            <div className="bg-white border border-[#E0E0DA] rounded-lg p-6 sm:p-7 space-y-5">
-              <div className="flex items-start justify-between gap-4 pb-4 border-b border-[#E0E0DA]">
+            <div className="bg-white border border-[#DEDED8] rounded-lg p-6 sm:p-7 space-y-5">
+              <div className="flex items-start justify-between gap-4 pb-4 border-b border-[#DEDED8]">
                 <div className="space-y-1">
-                  <h3 className="font-display text-xl font-semibold text-[#141619]">
+                  <h3 className="font-display text-xl font-semibold text-[#0E1012]">
                     {activeDesk.name}
                   </h3>
-                  <p className="text-sm text-[#525760] flex items-center gap-1.5">
-                    <Phone className="w-4 h-4 text-[#15653A] shrink-0" aria-hidden="true" />
-                    <span className="font-mono tabular-nums">
+                  <p className="text-sm text-[#4E535C] flex items-center gap-1.5">
+                    <Phone className="w-4 h-4 text-[#8A6400] shrink-0" aria-hidden="true" />
+                    <span className="font-mono tabular-nums text-[#0E1012] font-medium">
                       WhatsApp Hotline: {WHATSAPP_DISPLAY}
                     </span>
                   </p>
                 </div>
               </div>
 
-              <dl className="divide-y divide-[#E0E0DA] text-sm">
+              <dl className="divide-y divide-[#DEDED8] text-sm">
                 <div className="py-3 grid grid-cols-12 gap-3">
-                  <dt className="col-span-4 text-xs font-mono text-[#525760]">Coverage</dt>
-                  <dd className="col-span-8 text-[#141619]">{activeDesk.coverage}</dd>
+                  <dt className="col-span-4 text-xs font-mono text-[#4E535C]">Coverage</dt>
+                  <dd className="col-span-8 text-[#0E1012]">{activeDesk.coverage}</dd>
                 </div>
                 <div className="py-3 grid grid-cols-12 gap-3">
-                  <dt className="col-span-4 text-xs font-mono text-[#525760]">Desk Hours</dt>
-                  <dd className="col-span-8 text-[#141619]">{activeDesk.hours}</dd>
+                  <dt className="col-span-4 text-xs font-mono text-[#4E535C]">Desk Hours</dt>
+                  <dd className="col-span-8 text-[#0E1012]">{activeDesk.hours}</dd>
                 </div>
                 <div className="py-3 grid grid-cols-12 gap-3">
-                  <dt className="col-span-4 text-xs font-mono text-[#525760]">Turnaround</dt>
-                  <dd className="col-span-8 text-[#141619]">{activeDesk.dispatchWindow}</dd>
+                  <dt className="col-span-4 text-xs font-mono text-[#4E535C]">Turnaround</dt>
+                  <dd className="col-span-8 text-[#0E1012]">{activeDesk.dispatchWindow}</dd>
                 </div>
                 <div className="py-3 grid grid-cols-12 gap-3">
-                  <dt className="col-span-4 text-xs font-mono text-[#525760]">Process</dt>
-                  <dd className="col-span-8 text-[#141619]">{activeDesk.services}</dd>
+                  <dt className="col-span-4 text-xs font-mono text-[#4E535C]">Process</dt>
+                  <dd className="col-span-8 text-[#0E1012]">{activeDesk.services}</dd>
                 </div>
               </dl>
             </div>
           </div>
 
-          <div className="lg:col-span-6 bg-white border border-[#E0E0DA] rounded-lg p-6 sm:p-8 space-y-5">
-            <div className="space-y-1.5 pb-4 border-b border-[#E0E0DA]">
-              <h3 className="font-display text-2xl font-semibold text-[#141619]">
+          <div className="lg:col-span-6 bg-white border border-[#DEDED8] rounded-lg p-6 sm:p-8 space-y-5">
+            <div className="space-y-1.5 pb-4 border-b border-[#DEDED8]">
+              <h3 className="font-display text-2xl font-semibold text-[#0E1012]">
                 Build a Custom WhatsApp Part Inquiry
               </h3>
-              <p className="text-sm text-[#525760]">
+              <p className="text-sm text-[#4E535C]">
                 Need multiple CAT part numbers or a part not pictured above? Enter your
                 details below to launch WhatsApp with a formatted inquiry.
               </p>
@@ -136,7 +136,7 @@ export function ShowroomInquirySection() {
               <div className="space-y-1.5">
                 <label
                   htmlFor="wa-buyer-name"
-                  className="block text-xs font-medium text-[#141619]"
+                  className="block text-xs font-medium text-[#0E1012]"
                 >
                   Your Name / Company
                 </label>
@@ -146,14 +146,14 @@ export function ShowroomInquirySection() {
                   value={buyerName}
                   onChange={(e) => setBuyerName(e.target.value)}
                   placeholder="Engr. Tunde Adeyemi"
-                  className="w-full min-h-[44px] px-3.5 py-2.5 text-sm bg-[#F7F7F5] border border-[#E0E0DA] rounded-md text-[#141619] placeholder:text-[#7A808A] focus:bg-white focus:border-[#15653A]"
+                  className="w-full min-h-[44px] px-3.5 py-2.5 text-sm bg-[#F6F6F4] border border-[#DEDED8] rounded-md text-[#0E1012] placeholder:text-[#7A808A] focus:bg-white focus:border-[#0E1012]"
                 />
               </div>
 
               <div className="space-y-1.5">
                 <label
                   htmlFor="wa-machine-model"
-                  className="block text-xs font-medium text-[#141619]"
+                  className="block text-xs font-medium text-[#0E1012]"
                 >
                   CAT Model or Serial Prefix
                 </label>
@@ -163,7 +163,7 @@ export function ShowroomInquirySection() {
                   value={machineModel}
                   onChange={(e) => setMachineModel(e.target.value)}
                   placeholder="e.g. CAT 336D / D6R"
-                  className="w-full min-h-[44px] px-3.5 py-2.5 text-sm bg-[#F7F7F5] border border-[#E0E0DA] rounded-md text-[#141619] placeholder:text-[#7A808A] focus:bg-white focus:border-[#15653A]"
+                  className="w-full min-h-[44px] px-3.5 py-2.5 text-sm bg-[#F6F6F4] border border-[#DEDED8] rounded-md text-[#0E1012] placeholder:text-[#7A808A] focus:bg-white focus:border-[#0E1012]"
                 />
               </div>
             </div>
@@ -171,7 +171,7 @@ export function ShowroomInquirySection() {
             <div className="space-y-1.5">
               <label
                 htmlFor="wa-part-numbers"
-                className="block text-xs font-medium text-[#141619]"
+                className="block text-xs font-medium text-[#0E1012]"
               >
                 CAT Part Numbers or Component Descriptions
               </label>
@@ -181,23 +181,23 @@ export function ShowroomInquirySection() {
                 value={partNumbers}
                 onChange={(e) => setPartNumbers(e.target.value)}
                 placeholder="e.g. 259-0815 Main Hydraulic Pump (1x), 1U-3352 Bucket Teeth (10x), 1R-1808 Oil Filters (6x)"
-                className="w-full px-3.5 py-2.5 text-sm bg-[#F7F7F5] border border-[#E0E0DA] rounded-md text-[#141619] placeholder:text-[#7A808A] focus:bg-white focus:border-[#15653A] resize-y"
+                className="w-full px-3.5 py-2.5 text-sm bg-[#F6F6F4] border border-[#DEDED8] rounded-md text-[#0E1012] placeholder:text-[#7A808A] focus:bg-white focus:border-[#0E1012] resize-y"
               />
             </div>
 
-            <div className="bg-[#F7F7F5] border border-[#E0E0DA] rounded-md p-4 space-y-2">
+            <div className="bg-[#F6F6F4] border border-[#DEDED8] rounded-md p-4 space-y-2">
               <div className="flex items-center justify-between gap-2">
-                <span className="text-xs font-mono text-[#525760]">
+                <span className="text-xs font-mono text-[#4E535C]">
                   Formatted WhatsApp Message
                 </span>
                 <button
                   type="button"
                   onClick={handleCopy}
-                  className="inline-flex items-center gap-1.5 text-xs font-medium text-[#141619] hover:text-[#15653A] cursor-pointer"
+                  className="inline-flex items-center gap-1.5 text-xs font-medium text-[#0E1012] hover:text-[#8A6400] cursor-pointer"
                 >
                   {copied ? (
                     <>
-                      <Check className="w-3.5 h-3.5 text-[#15653A]" aria-hidden="true" />
+                      <Check className="w-3.5 h-3.5 text-[#8A6400]" aria-hidden="true" />
                       <span>Copied</span>
                     </>
                   ) : (
@@ -208,7 +208,7 @@ export function ShowroomInquirySection() {
                   )}
                 </button>
               </div>
-              <pre className="text-xs font-mono text-[#141619] whitespace-pre-wrap leading-relaxed">
+              <pre className="text-xs font-mono text-[#0E1012] whitespace-pre-wrap leading-relaxed">
                 {customMessage}
               </pre>
             </div>
@@ -217,7 +217,7 @@ export function ShowroomInquirySection() {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full min-h-[48px] px-6 py-3 text-sm font-medium text-white bg-[#15653A] hover:bg-[#104E2C] rounded-md transition-colors duration-150 inline-flex items-center justify-center gap-2"
+              className="w-full min-h-[48px] px-6 py-3 text-sm font-semibold text-[#0E1012] bg-[#FFCD11] hover:bg-[#EAB800] rounded-md transition-colors duration-150 inline-flex items-center justify-center gap-2"
             >
               <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>Send Inquiry on WhatsApp</span>
